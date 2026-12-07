@@ -1,149 +1,198 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ABA Therapy and Early Intervention Services - ABAKADA</title>
-        <style>
-        body {
-            margin: 0;
-            padding: 0;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            font-family: Georgia, serif;
-        }
-        .header {
-            margin-top: 4rem;
-            font-size: 2.5rem;
-            font-weight: bolder;
-            color: #223d3c;
-            /* background: #f8f3f2; Subtle gradient background */
-            /* padding: 0.5rem; Adds spacing inside the background */
-            /* display: inline-block; Ensures background only covers the text */
-            /* border-radius: 8px; Optional: adds rounded corners */
-            text-shadow: 0 0 8px #f8f3f2; /* Shadow effect with your chosen color */
-        }
-        .underheader {
-            margin-top: 1rem;
-            font-size: 1rem;
-            font-weight: bold;
-            color: #9a4c2e;
-            text-shadow: 0 0 8px #f8f3f2; /* Shadow effect with your chosen color */
-        }
-        .main-content {
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            gap: 1rem;
-        }
-        .launching {
-            font-size: 5rem;
-            font-weight: bold;
-            color: #223d3c; /* Change to your desired color */
-            text-shadow: 0 0 8px #f8f3f2; /* Shadow effect with your chosen color */
-
-        }
-        .subtitle {
-            font-size: 1.0rem;
-            color: #456922;
-            text-shadow: 0 0 8px #f8f3f2; /* Shadow effect with your chosen color */
-
-        }
-        .cta-button {
-            margin-top: 2rem;
-            padding: 0.8rem 2rem;
-            background-color: #9a4c2e;
-            color: #f8f3f2;
-            text-decoration: none;
-            border-radius: 25px;
-            font-weight: bold;
-            transition: background-color 0.3s;
-        }
-        .cta-button:hover {
-            background-color: #333;
-        }
-        .background {
-            position: fixed;
-            top: 50%;
-            left: 50%;
-            min-width: 100%;
-            min-height: 100%;
-            width: auto;
-            height: auto;
-            transform: translate(-50%, -50%);
-            background-size: cover;
-            background-position: center;
-            z-index: -1;
-            object-fit: cover;
-        }
-        .visually-hidden {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            padding: 0;
-            margin: -1px;
-            overflow: hidden;
-            clip: rect(0, 0, 0, 0);
-            border: 0;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abakada | Early Intervention in New York City</title>
+<meta name="description" content="Abakada is a New York City Early Intervention agency. We connect families and service coordinators with therapists who support children from birth to age three.">
+<meta name="theme-color" content="#edf5e8">
+<meta property="og:title" content="Abakada | Early Intervention in New York City">
+<meta property="og:description" content="Speech, occupational, and physical therapy, special instruction, and ABA for young children across New York City.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<script src="art/manifest.js" defer></script>
+<script src="art/config.js" defer></script>
+<script src="js/art.js" defer></script>
 </head>
 <body>
-    <div class="header">ABAKADA</div>
-    <div class="underheader"> ABA Therapy and Early Intervention Services</div>
-    <div class="main-content">
-        <div class="launching">Launching <br> soon!</div>
-        <div class="subtitle">We are currently making some <br> improvements to our website!</div>
-        <a href="https://forms.office.com/r/pC8bVEmbjM" class="cta-button">Join our team</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="./" class="brand" aria-label="Abakada home">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="2" y="22" width="16" height="16" rx="3.5" fill="#edb353"/>
+        <path d="M22 18V10a8 8 0 0 1 16 0v8z" fill="#eb8f77"/>
+        <circle cx="10" cy="10" r="8" fill="#81a994"/>
+        <path d="M22 38V22a16 16 0 0 1 16 16z" fill="#235b49"/>
+      </svg>
+      <span>abakada</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#families">Families</a>
+      <a href="#coordinators">Service coordinators</a>
+      <a href="#join">Providers</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="header-call" href="tel:+19342225232">(934) 222-5232</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <span class="art" data-slot="hero" aria-hidden="true"></span>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">Early Intervention in New York City</p>
+        <h1>Support for your child’s early years.</h1>
+        <p class="lede">Abakada is an Early Intervention agency based in New York City. We help families and service coordinators connect with providers who support young children’s development.</p>
+        <div class="actions">
+          <a class="button" href="#families">Find your next step</a>
+          <a class="button ghost" href="#contact">Contact Abakada</a>
+        </div>
+      </div>
+
+      <figure class="blocks">
+        <div class="arch" aria-hidden="true">
+          <div class="block block-a"><span class="art" data-slot="block-a"></span><b>a</b></div>
+          <div class="block block-ba"><span class="art" data-slot="block-ba"></span><b>ba</b></div>
+          <div class="block block-ka"><span class="art" data-slot="block-ka"></span><b>ka</b></div>
+          <div class="block block-da"><span class="art" data-slot="block-da"></span><b>da</b></div>
+        </div>
+        <figcaption><strong>a, ba, ka, da.</strong> Abakada is the alphabet Filipino children learn first, one sound at a time. Every child builds language in small steps.</figcaption>
+      </figure>
     </div>
-<div id="background-description" class="visually-hidden" aria-live="polite"></div>
-<div id="background1" class="background"></div>
-<div id="background2" class="background"></div>
+  </section>
 
+  <section class="paths" aria-labelledby="paths-title">
+    <div class="wrap">
+      <h2 id="paths-title">How can we help?</h2>
+      <div class="path-list">
+        <article class="path" id="families">
+          <span class="art icon" data-slot="icon-families" aria-hidden="true"></span>
+          <h3>For families</h3>
+          <p>If you have questions about your child’s development or want to learn how to make a referral, start with the NYC Early Intervention Program.</p>
+          <a class="path-link" href="https://www.nyc.gov/site/doh/health/health-topics/early-intervention.page">Visit NYC Early Intervention</a>
+        </article>
+        <article class="path" id="coordinators">
+          <span class="art icon" data-slot="icon-coordinators" aria-hidden="true"></span>
+          <h3>For service coordinators</h3>
+          <p>Checking coverage for an existing case? Have the requested discipline and the service ZIP code ready when you call.</p>
+          <a class="path-link" href="tel:+19342225232">Call to check availability</a>
+        </article>
+        <article class="path" id="providers">
+          <span class="art icon" data-slot="icon-providers" aria-hidden="true"></span>
+          <h3>For providers</h3>
+          <p>Interested in working with Abakada? Tell us your discipline, the areas you serve, and your availability.</p>
+          <a class="path-link" href="#join">See how to join</a>
+        </article>
+      </div>
+    </div>
+  </section>
 
-<script>
-// Adjust this value to change the opacity of the ABAKADA background (0.0 to 1.0)
-const abakadaBackgroundOpacity = 0.3;
+  <section class="steps" aria-labelledby="steps-title">
+    <span class="art" data-slot="steps" aria-hidden="true"></span>
+    <div class="wrap">
+      <div class="steps-head">
+        <h2 id="steps-title">How Early Intervention works</h2>
+        <p>Early Intervention serves children from birth to age three who have a developmental delay or disability. In New York, services come at no cost to families.</p>
+      </div>
+      <ol class="step-list">
+        <li>
+          <h3>Referral</h3>
+          <p>A parent, doctor, or caregiver with a concern about a child under three calls 311 to make a referral.</p>
+        </li>
+        <li>
+          <h3>Evaluation</h3>
+          <p>A free evaluation looks at how the child moves, plays, talks, and learns, and whether they are eligible.</p>
+        </li>
+        <li>
+          <h3>Family plan</h3>
+          <p>The family and a team write an Individualized Family Service Plan (IFSP) that sets goals and services.</p>
+        </li>
+        <li class="ours">
+          <h3>Services</h3>
+          <p>Therapists work with the child at home, at daycare, or in the community. This is where Abakada comes in.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
 
-const images = [
-    {src: 'images/image1.jpg', alt: 'A drawing of autumn leaves'},
-    // {src: 'images/image2.jpg', alt: 'Abstract drawing of blue paint on yellow paper'},
-    {src: 'images/image3.jpg', alt: 'A drawing of a rainbow'},
-    // {src: 'images/image4.jpg', alt: 'Abstract drawing on yellow paper'},
-    // {src: 'images/image5.jpg', alt: 'A drawing of a tree, rainbow, and a person flying a kite'},
-    {src: 'images/image.jpg', alt: 'White background'}
-];
-let currentIndex = 0;
-let currentBackground = 1;
+  <section class="services" aria-labelledby="services-title">
+    <span class="art" data-slot="services" aria-hidden="true"></span>
+    <div class="wrap services-grid">
+      <div>
+        <h2 id="services-title">Find the right support</h2>
+        <p>Contact our staffing team to ask about availability for the service and location you need.</p>
+        <ul class="disciplines">
+          <li>Speech therapy</li>
+          <li>Occupational therapy</li>
+          <li>Physical therapy</li>
+          <li>Special instruction</li>
+          <li>Applied behavior analysis</li>
+        </ul>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Where do I start if I have a concern?</summary>
+          <p>Visit the <a href="https://www.nyc.gov/site/doh/health/health-topics/early-intervention.page">NYC Early Intervention Program</a> for referral information, or call 311.</p>
+        </details>
+        <details>
+          <summary>My child already has a service coordinator. What now?</summary>
+          <p>Ask your service coordinator to contact us with the service discipline and ZIP code so we can check availability.</p>
+        </details>
+        <details>
+          <summary>How do I share case documents?</summary>
+          <p>Call Abakada for secure submission instructions before sending records or other identifiable information.</p>
+        </details>
+      </div>
+    </div>
+  </section>
 
-function changeBackground() {
-    const nextIndex = (currentIndex + 1) % images.length;
-    const fadeOutElement = document.getElementById(`background${currentBackground}`);
-    const fadeInElement = document.getElementById(`background${3 - currentBackground}`);
-    fadeInElement.style.backgroundImage = `url('${images[nextIndex].src}')`;
-    fadeInElement.style.opacity = '1';
-    fadeOutElement.style.opacity = '0';
-    document.getElementById('background-description').textContent = images[nextIndex].alt;
-    currentIndex = nextIndex;
-    currentBackground = 3 - currentBackground;
-}
+  <section class="join" id="join" aria-labelledby="join-title">
+    <span class="art" data-slot="join" aria-hidden="true"></span>
+    <div class="wrap join-grid">
+      <h2 id="join-title">Work with Abakada</h2>
+      <div>
+        <p>We work with licensed speech-language pathologists, occupational and physical therapists, special educators, and behavior analysts who want to serve young children and their families across New York City.</p>
+        <p>Tell us your discipline, the areas you serve, and your availability.</p>
+        <div class="actions">
+          <a class="button" href="https://forms.office.com/r/pC8bVEmbjM">Apply to join our team</a>
+          <a class="button ghost" href="mailto:ogianan@abakada.us?subject=Provider%20inquiry">Email a question</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-// Set initial background
-document.getElementById('background1').style.backgroundImage = `url('${images[0].src}')`;
-document.getElementById('background1').style.opacity = '1';
-document.getElementById('background2').style.opacity = '0';
-document.getElementById('background-description').textContent = images[0].alt;
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <span class="art" data-slot="contact" aria-hidden="true"></span>
+    <div class="wrap contact-grid">
+      <div>
+        <h2 id="contact-title">Get in touch</h2>
+        <p>Call for staffing, billing, or program questions. Use email for general inquiries.</p>
+      </div>
+      <dl class="contact-list">
+        <div><dt>Phone</dt><dd><a href="tel:+19342225232">(934) 222-5232</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:ogianan@abakada.us">ogianan@abakada.us</a></dd></div>
+        <div><dt>Mail</dt><dd>1178 Broadway, 3F #496<br>New York, NY 10001</dd></div>
+      </dl>
+    </div>
+  </section>
 
-// Set ABAKADA background opacity
-document.getElementById('content').style.backgroundColor = `rgba(255, 255, 255, ${abakadaBackgroundOpacity})`;
+</main>
 
-// Change background every 8.9 seconds
-setInterval(changeBackground, 15000);
-</script>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand">
+      <strong>Abakada, Inc.</strong>
+      <span>Early Intervention services in New York City</span>
+    </div>
+    <p class="credit"><span class="art" data-slot="footer" aria-hidden="true"></span>The drawings on this site were made by the youngest artists in our family.</p>
+  </div>
+</footer>
 </body>
 </html>
