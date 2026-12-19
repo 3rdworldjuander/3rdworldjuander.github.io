@@ -11,7 +11,7 @@
   --coral: #eb8f77;
   --rust: #a63c1e;
 
-  --serif: Georgia, Gelasio, serif;
+  --serif: "Young Serif", Georgia, serif;
   --sans: "Atkinson Hyperlegible", system-ui, sans-serif;
   --wrap: min(1160px, calc(100% - 48px));
 }
@@ -36,15 +36,15 @@ img, svg { display: block; }
 
 h1, h2, h3 {
   font-family: var(--serif);
-  font-weight: 700;
-  line-height: 1.05;
-  letter-spacing: -0.035em;
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.015em;
   margin: 0 0 0.5em;
   text-wrap: balance;
 }
 h1 { font-size: clamp(2.9rem, 6.2vw, 5.4rem); line-height: 1.02; }
 h2 { font-size: clamp(2.1rem, 3.8vw, 3.2rem); }
-h3 { font-size: 1.5rem; letter-spacing: -0.02em; }
+h3 { font-size: 1.5rem; }
 p { margin: 0 0 1.1em; max-width: 62ch; text-wrap: pretty; }
 
 .skip { position: absolute; left: 12px; top: -100px; z-index: 10; }
@@ -67,19 +67,37 @@ p { margin: 0 0 1.1em; max-width: 62ch; text-wrap: pretty; }
 .button.ghost { background: transparent; color: var(--green); }
 .button.ghost:hover { background: var(--green); color: #fff; }
 
-/* ---------- Header (two-tone, from the first draft) ---------- */
-.site-header { background: var(--paper); }
+/* ---------- Header ---------- */
+.site-header { background: var(--mint); }
 .site-header .wrap {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  gap: 24px;
-  padding-block: 23px;
+  gap: 32px;
+  padding-block: 22px;
 }
-.brand { font: bold 32px var(--serif); letter-spacing: -1.4px; text-decoration: none; }
-.site-header nav { display: flex; gap: 24px; flex-wrap: wrap; }
-.site-header nav a { font: 650 15px system-ui, sans-serif; text-decoration: none; }
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font: 2rem/1 var(--serif);
+  letter-spacing: -0.03em;
+}
+.brand .mark { width: 34px; height: 34px; }
+.site-header nav { display: flex; gap: 26px; flex-wrap: wrap; margin-left: auto; }
+.site-header nav a { text-decoration: none; font-weight: 700; font-size: 0.94rem; }
 .site-header nav a:hover { text-decoration: underline; }
+.header-call {
+  font-weight: 700;
+  font-size: 0.94rem;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1.5px solid var(--green);
+  color: var(--green);
+  white-space: nowrap;
+}
+.header-call:hover { background: var(--green); color: #fff; }
 
 /* ---------- Artwork layers (filled by js/art.js) ---------- */
 section { position: relative; overflow: hidden; }
@@ -142,7 +160,7 @@ section > .wrap { position: relative; z-index: 1; }
 }
 .block b {
   position: relative;
-  font: 700 clamp(1.7rem, 4.6vw, 3.9rem)/1 var(--serif);
+  font: 400 clamp(1.7rem, 4.6vw, 3.9rem)/1 var(--serif);
   letter-spacing: -0.04em;
 }
 .block .art { inset: 6%; }
@@ -165,7 +183,7 @@ section > .wrap { position: relative; z-index: 1; }
   color: var(--green);
   max-width: 46ch;
 }
-.blocks figcaption strong { font-family: var(--serif); font-weight: 700; color: var(--ink); }
+.blocks figcaption strong { font-family: var(--serif); font-weight: 400; color: var(--ink); }
 
 /* ---------- Paths ---------- */
 .paths { padding: 88px 0 72px; }
@@ -219,7 +237,7 @@ section > .wrap { position: relative; z-index: 1; }
 .step-list li::before {
   content: counter(step);
   display: block;
-  font: 700 2.6rem/1 var(--serif);
+  font: 2.6rem/1 var(--serif);
   color: var(--sage);
   margin-bottom: 18px;
 }
@@ -281,7 +299,7 @@ section > .wrap { position: relative; z-index: 1; }
 }
 .contact-list div:last-child { border-bottom: 1px solid rgb(255 255 255 / 0.22); }
 .contact-list dt { color: #b9d2c0; font-size: 0.94rem; padding-top: 3px; }
-.contact-list dd { margin: 0; font: 700 1.3rem/1.35 var(--serif); letter-spacing: -0.02em; }
+.contact-list dd { margin: 0; font: 1.35rem/1.35 var(--serif); }
 .contact-list a { text-decoration: none; }
 .contact-list a:hover { text-decoration: underline; }
 
@@ -300,8 +318,9 @@ section > .wrap { position: relative; z-index: 1; }
 }
 @media (max-width: 760px) {
   body { font-size: 17px; }
-  .site-header .wrap { flex-direction: column; align-items: flex-start; gap: 8px; }
-  .site-header nav { gap: 10px 16px; }
+  .site-header .wrap { flex-wrap: wrap; gap: 14px 20px; }
+  .site-header nav { order: 3; width: 100%; margin: 0; gap: 8px 18px; }
+  .header-call { margin-left: auto; }
   .hero { padding: 36px 0 56px; }
   .hero-grid, .services-grid, .join-grid, .contact-grid { grid-template-columns: 1fr; gap: 32px; }
   .hero > .art[data-slot="hero"] { width: 120%; height: 60%; top: 0; }
